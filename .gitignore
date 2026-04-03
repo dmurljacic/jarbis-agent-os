@@ -1,0 +1,56 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+ui/node_modules/
+.next/
+ui/.next/
+out/
+ui/out/
+
+# Local runtime state
+backups/
+data/
+logs/
+*.log
+ui/temp/
+tmp/
+
+# PocketBase local runtime
+pocketbase/pocketbase
+pocketbase/pb_data/
+
+# Local connectors and inboxes
+inbox
+YNAB
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# TypeScript build metadata
+*.tsbuildinfo
